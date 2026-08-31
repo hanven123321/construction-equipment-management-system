@@ -1,0 +1,15 @@
+/* Large ledgers keep their decision context visible while only records scroll. */
+@media(min-width:1001px){
+  .workarea>header{position:sticky;top:-35px;z-index:40;padding:20px 0 14px;background:#f2f4f1eF;backdrop-filter:blur(14px)}
+  .ledger-insights,.map-summary,.dashboard-kpis,.analytics-summary,.warehouse-summary,.maintenance-summary{position:sticky;top:64px;z-index:30;margin-top:8px;background:#f2f4f1;padding:8px 0}
+  .equipment-toolbar{position:sticky;top:244px;z-index:29;margin:0;padding:12px 0;background:#f2f4f1}
+  .ledger-filters{position:sticky;top:318px;z-index:28;padding:10px 0;margin:0;background:#f2f4f1}
+  .global-map-filters,.map-hierarchy{position:sticky;z-index:28;background:#f2f4f1}
+  .map-hierarchy{top:244px}.global-map-filters{top:294px;padding:10px 0}
+  .equipment-table{max-height:calc(100vh - 385px);overflow-y:auto;overscroll-behavior:contain}
+  .equipment-table .table-head{position:sticky;top:0;z-index:4}
+  .governance-panel,.audit-ledger,.warehouse-ledger,.maintenance-ledger{max-height:calc(100vh - 300px);overflow:auto;overscroll-behavior:contain}
+}
+
+/* Detail drawers must always sit above sticky summaries and filters. */
+.drawer-mask{z-index:120!important}

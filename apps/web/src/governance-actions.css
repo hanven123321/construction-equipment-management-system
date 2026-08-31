@@ -1,0 +1,1 @@
+.governance-actions,.row-actions{display:flex;gap:7px;align-items:center}.governance-actions button,.row-actions button{padding:8px 10px;border:1px solid #d6dfd8;background:#fff;border-radius:8px}.governance-actions span{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#e8f0eb}.governance-row{grid-template-columns:1.4fr 1fr 1.5fr .6fr 1.1fr}

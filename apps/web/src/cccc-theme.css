@@ -1,0 +1,8 @@
+.workspace{background:#f4f8fc}
+.workspace>aside{position:sticky;top:0;height:100vh;overflow-y:auto;align-self:start;background:linear-gradient(165deg,#005bac 0%,#277cc0 28%,#dcecf8 72%,#fff 100%);color:white;box-shadow:8px 0 28px rgba(0,91,172,.12);z-index:20}
+.side-caption{color:#e5f3ff}
+.workspace nav button{color:#f2f8fd;text-shadow:0 1px 2px rgba(0,55,105,.25)}
+.workspace nav button span{color:#d6ebfa}
+.workspace nav button.selected,.workspace nav button:hover{background:rgba(255,255,255,.92);color:#005bac;text-shadow:none;box-shadow:0 8px 22px rgba(0,67,126,.12)}
+.danger-action{border:1px solid #d95f5f!important;background:#fff!important;color:#b42318!important;border-radius:9px;padding:8px 12px;cursor:pointer}
+.delete-dock{margin:22px 0 4px;padding:14px 18px;background:#fff;border:1px solid #f0caca;border-radius:14px}.delete-dock summary{cursor:pointer;color:#9f1d18;font-weight:700}.delete-dock p{font-size:12px;color:#777}.delete-dock>div{display:flex;gap:8px;flex-wrap:wrap;max-height:180px;overflow:auto}

@@ -1,0 +1,10 @@
+.allocation-summary{overflow:hidden}
+.allocation-pie-button{width:100%;display:flex;align-items:center;gap:24px;padding:28px;border:0;background:linear-gradient(135deg,#fff,#f3faff);text-align:left;cursor:pointer;transition:transform .18s ease,background .18s ease}
+.allocation-pie-button:hover{background:#edf8ff;transform:translateY(-2px)}
+.allocation-pie{--unallocated:0;width:148px;height:148px;border-radius:50%;background:conic-gradient(#f39b37 calc(var(--unallocated)*1%),#1486c5 0);display:grid;place-content:center;position:relative;flex:0 0 auto;box-shadow:0 12px 34px rgba(13,109,168,.2)}
+.allocation-pie::before{content:"";position:absolute;inset:18px;border-radius:50%;background:#fff}
+.allocation-pie strong,.allocation-pie small{position:relative;z-index:1;text-align:center}
+.allocation-pie strong{font-size:28px;color:#123c57}.allocation-pie small{font-size:12px;color:#b56c17;letter-spacing:.08em}
+.allocation-pie-button>div:last-child{display:grid;gap:8px}.allocation-pie-button b{font-size:18px;color:#143c57}.allocation-pie-button p{margin:0;color:#60788a}.allocation-pie-button span{color:#0877bd;font-weight:700}
+.allocation-definition{margin:0;padding:13px 20px;background:#f6fafc;color:#6d8190;font-size:12px;border-top:1px solid #e4eef4}
+@media(max-width:760px){.allocation-pie-button{align-items:flex-start;padding:20px;gap:16px}.allocation-pie{width:112px;height:112px}.allocation-pie strong{font-size:22px}}

@@ -1,0 +1,27 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.cedp.collector'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.cedp.collector'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+        buildConfigField 'String', 'DEVICE_CHANNEL', '"universal"'
+    }
+    flavorDimensions 'vendor'
+    productFlavors {
+        universal { dimension 'vendor'; buildConfigField 'String', 'DEVICE_CHANNEL', '"universal"' }
+        samsung { dimension 'vendor'; applicationIdSuffix '.samsung'; buildConfigField 'String', 'DEVICE_CHANNEL', '"samsung"' }
+        huawei { dimension 'vendor'; applicationIdSuffix '.huawei'; buildConfigField 'String', 'DEVICE_CHANNEL', '"huawei"' }
+        xiaomi { dimension 'vendor'; applicationIdSuffix '.xiaomi'; buildConfigField 'String', 'DEVICE_CHANNEL', '"xiaomi"' }
+    }
+    buildTypes { release { minifyEnabled false; proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro' } }
+    buildFeatures { buildConfig true }
+}
+
+dependencies {
+    implementation 'com.google.zxing:core:3.5.3'
+}
